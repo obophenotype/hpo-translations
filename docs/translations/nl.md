@@ -2,7 +2,7 @@
 
 ## Working Group
 
-A Working Group is being formed at the moment, please [contact](../contact.md) us if there is any interest in joining.
+A Working Group is being formed at the moment. The point of contact is [Kim Van Roey](https://orcid.org/0009-0004-0187-3652) (`@kimvanroey`); more members will be added later. Please [contact](../contact.md) us if there is any interest in joining.
 
 ## Translations
 
