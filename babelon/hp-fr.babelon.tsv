@@ -1005,7 +1005,9 @@ HP:0000609	en	fr	IAO:0000115	Underdevelopment of the optic nerve	OFFICIAL	Défau
 HP:0000609	en	fr	rdfs:label	Optic nerve hypoplasia	OFFICIAL	Hypoplasie du nerf optique
 HP:0000610	en	fr	IAO:0000115	Any structural abnormality of the choroid	OFFICIAL	Toute anomalie structurelle de la choroïde
 HP:0000610	en	fr	rdfs:label	Abnormal choroid morphology	OFFICIAL	Anomalie morphologique de la choroïde
+HP:0000612	en	fr	IAO:0000115	A coloboma of the iris	CANDIDATE	Un colobome de l'iris
 HP:0000612	en	fr	rdfs:label	Iris coloboma	OFFICIAL	colobome de l'iris
+HP:0000613	en	fr	IAO:0000115	Excessive sensitivity to light with the sensation of discomfort or pain in the eyes due to exposure to bright light	CANDIDATE	Sensibilité excessive à la lumière avec sensation de gêne ou de douleur dans les yeux en cas d'exposition à une lumière vive
 HP:0000613	en	fr	rdfs:label	Photophobia	OFFICIAL	Photophobie
 HP:0000614	en	fr	rdfs:label	Abnormal nasolacrimal system morphology	OFFICIAL	Anomalie du système nasolacrymal
 HP:0000615	en	fr	rdfs:label	Abnormal pupil morphology	OFFICIAL	Anomalie morphologique de la pupille
@@ -1223,6 +1225,7 @@ HP:0000834	en	fr	rdfs:label	Abnormality of the adrenal glands	OFFICIAL	Anomalie 
 HP:0000835	en	fr	rdfs:label	Adrenal hypoplasia	OFFICIAL	Hypoplasie surrénalienne
 HP:0000836	en	fr	rdfs:label	Hyperthyroidism	OFFICIAL	Hyperthyroïdie
 HP:0000836	en	fr	rdfs:label	Hyperthyroidism	OFFICIAL	Hyperthyroïdie
+HP:0000837	en	fr	IAO:0000115	Overproduction of gonadotropins (FSH, LH) by the anterior pituitary gland	CANDIDATE	Production anté-hypophysaire excessive de gonadotrophines (FSH, LH)
 HP:0000837	en	fr	rdfs:label	Increased circulating gonadotropin level	OFFICIAL	Taux circulant de gonadotrophines élevé
 HP:0000839	en	fr	rdfs:label	Pituitary dwarfism	OFFICIAL	Nanisme hypophysaire
 HP:0000840	en	fr	rdfs:label	Adrenogenital syndrome	OFFICIAL	Syndrome adrénogénital
@@ -1286,6 +1289,7 @@ HP:0000905	en	fr	rdfs:label	Progressive clavicular acroosteolysis	OFFICIAL	Acro-
 HP:0000907	en	fr	rdfs:label	Anterior rib cupping	OFFICIAL	Côtes évasées antérieurement
 HP:0000910	en	fr	rdfs:label	Wide-cupped costochondral junctions	OFFICIAL	Jonctions costochondrales largement excavées
 HP:0000911	en	fr	rdfs:label	Flat glenoid fossa	OFFICIAL	Cavité glénoïde plate
+HP:0000912	en	fr	IAO:0000115	A congenital skeletal deformity characterized by the elevation of one scapula (thus, one scapula is located superior to the other)	CANDIDATE	Anomalie squelettique congénitale avec élévation de la scapula (une est plus élevée que l'autre)
 HP:0000912	en	fr	rdfs:label	Sprengel anomaly	OFFICIAL	Anomalie de Sprengel
 HP:0000913	en	fr	rdfs:label	Posterior rib fusion	OFFICIAL	Fusion postérieure des côtes
 HP:0000914	en	fr	rdfs:label	Shield chest	OFFICIAL	Thorax en bouclier
